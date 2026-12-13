@@ -112,11 +112,11 @@
         "qmd": "qmd"
       },
       "locked": {
-        "lastModified": 1797044061,
-        "narHash": "sha256-Y/nXXBlaSpwrlFmkiIPeqWToNV7wlpnK/bQpFClOLjI=",
+        "lastModified": 1797149332,
+        "narHash": "sha256-gtNS0N/5LN82Qrwzn0H6jnRolemmRkl867qFI5Lfk70=",
         "owner": "openclaw",
         "repo": "nix-openclaw",
-        "rev": "15e7e80e9c5527902fe1de6e54ed47b802c774a4",
+        "rev": "7abf26b8bb8e435050bb5d4e04c1efd828ca1df5",
         "type": "github"
       },
       "original": {
